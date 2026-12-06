@@ -1,7 +1,5 @@
 """
-A4experiments.py -- every experiment of the COMP 3105A A4 project in one file.
-
-Usage, installation and the list of experiments are documented in README.md.
+Usage and installation are documented in README.md. Models are explained in detail in the submmited A4report.pdf
 
 Pipeline overview
 -----------------
