@@ -52,8 +52,4 @@ defaults in `BASE`. Results on GPU vary by about ±0.01 between runs.
 ## Final submission: 
 Olaia's model was selected for the final submission and is
 submitted separately (configuration `W5` of round 4). Further details,
-experimental results and design decisions are provided in the assignment report.****
-
-Olaia's model was selected for the final submission and is
-submitted separately (configuration `W5` of round 4). Further details,
 experimental results and design decisions are provided in the assignment report. and design decisions are provided in the assignment report.
